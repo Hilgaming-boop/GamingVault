@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0c0e12" />
+  <title>Open in GamingVault</title>
+  <meta name="description" content="Open this shared article directly inside the GamingVault Android app, or install it first." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="card">
+    <div class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 12h4m-2-2v4m7-2h.01M17 10h.01" />
+        <rect x="2" y="6" width="20" height="12" rx="5" />
+      </svg>
+    </div>
+
+    <p class="eyebrow">Shared Article · By HilGaming</p>
+    <h1 id="heading">Open in GamingVault</h1>
+    <p id="subtitle" class="subtitle">
+      Tap below to read this post inside GamingVault. If you don't have the app installed yet, download and install it first.
+    </p>
+
+    <div id="statusPill" class="status-pill is-idle" role="status" aria-live="polite">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span id="statusText">Ready to open in GamingVault</span>
+    </div>
+
+    <div class="actions">
+      <a id="openAppBtn" class="btn btn-primary hidden" href="#">
+        Open in GamingVault
+      </a>
+      <a id="installBtn" class="btn btn-secondary" href="#" rel="noopener noreferrer">
+        Download &amp; Install GamingVault
+      </a>
+    </div>
+
+    <p id="metaNote" class="meta">
+      Already have GamingVault installed? Make sure it's updated to open shared links automatically.
+    </p>
+  </main>
+
+  <p class="footer">GamingVault · hilgaming.online</p>
+
+  <script>
+    (function () {
+      // --- Single Configuration Block ---
+      var CONFIG = {
+        PACKAGE_NAME: "com.hilgaming.vault",
+        APP_SCHEME: "gamingvault",
+        APP_HOST: "article",
+        PATH_PREFIX: "/app/article/",
+        // Replace with your direct APK download link now, or keep the Play Store URL for launch.
+        DOWNLOAD_URL: "https://modsfire.com/Vv2ZNI3fLvpwW8J",
+        ALLOWED_WEB_HOSTS: ["www.hilgaming.online", "hilgaming.online"]
+      };
+
+      var SAFE_ID_REGEX = /^[A-Za-z0-9_-]{1,128}$/;
+
+      function getSafeArticleId() {
+        var path = window.location.pathname || "";
+        if (path.indexOf(CONFIG.PATH_PREFIX) === 0) {
+          var segment = path.slice(CONFIG.PATH_PREFIX.length).split("/")[0] || "";
+          try {
+            segment = decodeURIComponent(segment).trim();
+          } catch (_) {
+            segment = segment.trim();
+          }
+          if (SAFE_ID_REGEX.test(segment)) return segment;
+        }
+        var params = new URLSearchParams(window.location.search);
+        var queryId = (params.get("id") || "").trim();
+        return SAFE_ID_REGEX.test(queryId) ? queryId : "";
+      }
+
+      function getSafeHilGamingUrl() {
+        var params = new URLSearchParams(window.location.search);
+        var raw = (params.get("url") || "").trim();
+        if (!raw) return "";
+        try {
+          var parsed = new URL(raw);
+          if (parsed.protocol !== "https:") return "";
+          var host = (parsed.hostname || "").toLowerCase();
+          if (CONFIG.ALLOWED_WEB_HOSTS.indexOf(host) === -1) return "";
+          if (!parsed.pathname || parsed.pathname === "/") return "";
+          return parsed.toString();
+        } catch (_) {
+          return "";
+        }
+      }
+
+      function isAndroidDevice() {
+        return /Android/i.test(navigator.userAgent || "");
+      }
+
+      function buildDeepLinkPaths(articleId, webUrl) {
+        var query = webUrl ? ("?url=" + encodeURIComponent(webUrl)) : "";
+        var pathPart = articleId ? ("/" + encodeURIComponent(articleId)) : "";
+        var customUri = CONFIG.APP_SCHEME + "://" + CONFIG.APP_HOST + pathPart + query;
+        var fallbackPage = window.location.href;
+        var intentUri =
+          "intent://" + CONFIG.APP_HOST + pathPart + query +
+          "#Intent;scheme=" + CONFIG.APP_SCHEME +
+          ";package=" + CONFIG.PACKAGE_NAME +
+          ";S.browser_fallback_url=" + encodeURIComponent(fallbackPage) +
+          ";end";
+        return { customUri: customUri, intentUri: intentUri };
+      }
+
+      var articleId = getSafeArticleId();
+      var webUrl = getSafeHilGamingUrl();
+      var isAndroid = isAndroidDevice();
+      var links = buildDeepLinkPaths(articleId, webUrl);
+
+      var openAppBtn = document.getElementById("openAppBtn");
+      var installBtn = document.getElementById("installBtn");
+      var statusPill = document.getElementById("statusPill");
+      var statusText = document.getElementById("statusText");
+      var subtitle = document.getElementById("subtitle");
+      var metaNote = document.getElementById("metaNote");
+
+      if (/^https:\/\//i.test(CONFIG.DOWNLOAD_URL)) {
+        installBtn.href = CONFIG.DOWNLOAD_URL;
+      }
+
+      if (!articleId && !webUrl) {
+        subtitle.textContent = "This link is missing an article reference. Download GamingVault to browse all latest posts and guides.";
+        installBtn.classList.remove("btn-secondary");
+        installBtn.classList.add("btn-primary");
+        statusText.textContent = "GamingVault Android app";
+        return;
+      }
+
+      if (isAndroid) {
+        openAppBtn.href = links.intentUri;
+        openAppBtn.classList.remove("hidden");
+
+        // Attempt a single gentle handoff per tab session so back navigation never loops.
+        var sessionKey = "gv_tried_" + (articleId || webUrl);
+        var alreadyTried = false;
+        try {
+          alreadyTried = sessionStorage.getItem(sessionKey) === "1";
+        } catch (_) {
+          alreadyTried = false;
+        }
+
+        if (!alreadyTried) {
+          try {
+            sessionStorage.setItem(sessionKey, "1");
+          } catch (_) {
+            // Ignore storage errors in restricted WebViews.
+          }
+          statusPill.classList.remove("is-idle");
+          statusText.textContent = "Opening GamingVault…";
+          window.setTimeout(function () {
+            window.location.href = links.intentUri;
+          }, 250);
+          window.setTimeout(function () {
+            statusPill.classList.add("is-idle");
+            statusText.textContent = "Don't have the app yet? Install it below.";
+          }, 2200);
+        }
+      } else {
+        installBtn.classList.remove("btn-secondary");
+        installBtn.classList.add("btn-primary");
+        statusText.textContent = "Available for Android";
+        subtitle.textContent = "Open this link on an Android device with GamingVault installed, or download the app below.";
+        metaNote.textContent = "Shared links launch directly inside GamingVault on Android 12+ once installed.";
+      }
+    })();
+  </script>
+</body>
+</html>

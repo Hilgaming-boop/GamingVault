@@ -1,0 +1,144 @@
+<resources>
+    <string name="app_name">GamingVault</string>
+    <string name="brand_tagline">OLEH HILGAMING</string>
+    <string name="source_domain">hilgaming.online</string>
+
+    <string name="nav_vault">Beranda</string>
+    <string name="nav_explore">Jelajah</string>
+    <string name="nav_saved">Tersimpan</string>
+    <string name="nav_alerts">Notifikasi</string>
+
+    <string name="channel_updates_name">Pembaruan Game</string>
+    <string name="channel_updates_desc">Peringatan saat artikel dan panduan baru hadir dari hilgaming.online.</string>
+    <string name="channel_patches_name">Patch &amp; Mod</string>
+    <string name="channel_patches_desc">Sorotan pembaruan komunitas EA FC, PES, DLS, dan PPSSPP.</string>
+
+    <string name="action_sync_now">Sinkron</string>
+    <string name="action_check_updates">Cek sekarang</string>
+    <string name="action_send_test_alert">Tes notif</string>
+    <string name="action_enable_notifications">Aktifkan</string>
+    <string name="action_allow">Izinkan</string>
+    <string name="action_mark_all_read">Tandai dibaca</string>
+    <string name="action_share">Bagikan</string>
+    <string name="action_bookmark">Simpan</string>
+    <string name="action_remove_bookmark">Hapus simpanan</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_text_size">Ukuran teks</string>
+    <string name="action_clear_search">Hapus pencarian</string>
+    <string name="action_clear">Hapus</string>
+    <string name="action_clear_history">Hapus riwayat</string>
+    <string name="action_refresh">Segarkan</string>
+    <string name="action_open_browser">Buka di browser</string>
+    <string name="action_close">Tutup</string>
+
+    <string name="cd_app_logo">Logo GamingVault</string>
+    <string name="cd_article_cover">Gambar sampul artikel</string>
+    <string name="cd_notifications">Notifikasi dan pembaruan</string>
+    <string name="cd_hub_info">Setelan</string>
+    <string name="cd_sync_indicator">Sinkronkan artikel</string>
+    <string name="cd_offline_ready">Tersedia offline</string>
+
+    <string name="label_all">Semua</string>
+    <string name="home_alerts_prompt">Dapatkan notif postingan baru</string>
+    <string name="home_retry_status">Offline · mencoba ulang otomatis</string>
+    <string name="home_empty_title">Belum ada postingan</string>
+    <string name="home_empty_subtitle">Coba label lain atau tarik ke bawah untuk menyegarkan.</string>
+    <string name="min_read_format">%1$d mnt baca</string>
+
+    <string name="explore_title">Jelajah</string>
+    <string name="explore_search_hint">Cari artikel</string>
+    <string name="explore_empty_title">Tidak ada hasil</string>
+    <string name="explore_empty_subtitle">Coba kata kunci lain.</string>
+    <string name="posts_count_single">%1$d postingan</string>
+    <string name="posts_count_plural">%1$d postingan</string>
+
+    <string name="saved_title">Tersimpan</string>
+    <string name="saved_tab_bookmarks">Markah (%1$d)</string>
+    <string name="saved_tab_recent">Terbaru (%1$d)</string>
+    <string name="saved_empty_bookmarks_title">Belum ada markah</string>
+    <string name="saved_empty_bookmarks_sub">Simpan artikel untuk dibaca kapan saja.</string>
+    <string name="saved_empty_recent_title">Belum ada riwayat baca</string>
+    <string name="saved_empty_recent_sub">Artikel yang Anda buka akan tampil di sini.</string>
+    <string name="saved_browse_cta">Jelajahi artikel</string>
+
+    <string name="alerts_title">Notifikasi</string>
+    <string name="alerts_disabled_notice">Notifikasi dinonaktifkan</string>
+    <string name="alerts_update_alerts">Peringatan pembaruan</string>
+    <string name="alerts_background_checks">Cek otomatis</string>
+    <string name="alerts_topics">Topik</string>
+    <string name="alerts_retry_waiting">Offline · mencoba ulang saat terhubung</string>
+    <string name="alerts_dark_mode">Mode gelap</string>
+    <string name="alerts_text_size">Ukuran</string>
+    <string name="alerts_language">Bahasa aplikasi</string>
+    <string name="alerts_recent">Terbaru</string>
+    <string name="alerts_empty_title">Belum ada notifikasi</string>
+    <string name="alerts_empty_sub">Pembaruan baru akan tampil di sini.</string>
+
+    <string name="freq_hourly">Tiap 1 jam</string>
+    <string name="freq_six_hours">Tiap 6 jam</string>
+    <string name="freq_daily">Harian</string>
+
+    <string name="language_picker_title">Pilih bahasa aplikasi</string>
+    <string name="language_system_default">Default sistem</string>
+    <string name="language_changed_msg">Bahasa diperbarui: %1$s</string>
+
+    <string name="about_title">Setelan</string>
+    <string name="about_source">Sumber</string>
+    <string name="about_cached_posts">Postingan tersimpan</string>
+    <string name="about_bookmarks">Markah</string>
+    <string name="about_last_sync">Sinkron terakhir</string>
+    <string name="about_retry_queue">Antrean ulang</string>
+    <string name="about_waiting_connection">Menunggu koneksi</string>
+    <string name="about_rewarded_ads">Iklan berhadiah</string>
+    <string name="about_ads_active">Aktif (24j/artikel)</string>
+    <string name="about_ads_standby">Siaga</string>
+    <string name="about_app_links">Tautan aplikasi</string>
+    <string name="about_sync_now">Sinkron sekarang</string>
+
+    <string name="reader_loading">Memuat artikel…</string>
+    <string name="reader_not_found_title">Artikel belum tersedia offline</string>
+    <string name="reader_not_found_sub">Sinkronkan feed untuk membuka artikel ini di GamingVault.</string>
+    <string name="reader_back_to_vault">Kembali ke Beranda</string>
+    <string name="reader_up_next">Berikutnya</string>
+    <string name="reader_watch_ad_unlock">Tonton iklan untuk buka unduhan 24 jam</string>
+    <string name="reader_video_label">Video</string>
+    <string name="reader_open_youtube">Buka di YouTube</string>
+    <string name="reader_play_video">Putar video</string>
+    <string name="viewer_default_title">Penampil Unduhan</string>
+    <string name="viewer_unsupported_url">Tautan ini menggunakan format yang tidak didukung.</string>
+
+    <string name="share_open_in_app">Buka di GamingVault: %1$s</string>
+    <string name="share_download_first">Belum punya GamingVault? Unduh &amp; pasang dulu: %1$s</string>
+
+    <string name="action_translate">Terjemahkan</string>
+    <string name="action_retry">Coba lagi</string>
+    <string name="translate_dialog_title">Terjemahkan artikel</string>
+    <string name="translate_translating">Menerjemahkan ke %1$s…</string>
+    <string name="translate_banner_label">Diterjemahkan ke %1$s</string>
+    <string name="translate_show_original">Tampilkan asli</string>
+    <string name="translate_error_prefix">Gagal menerjemahkan: %1$s</string>
+    <string name="ad_label">Iklan</string>
+
+    <string name="about_app_version">Versi aplikasi</string>
+    <string name="about_check_app_update">Cek pembaruan aplikasi</string>
+    <string name="update_checking_now">Memeriksa pembaruan…</string>
+    <string name="update_dialog_title">Pembaruan baru tersedia</string>
+    <string name="update_version_transition">v%1$s → v%2$s</string>
+    <string name="update_whats_new">Yang baru</string>
+    <string name="update_action_now">Perbarui</string>
+    <string name="update_action_skip">Lewati versi</string>
+    <string name="update_action_later">Nanti</string>
+    <string name="update_downloading_title">Mengunduh v%1$s…</string>
+    <string name="update_action_cancel">Batal</string>
+    <string name="update_permission_title">Izinkan pemasangan</string>
+    <string name="update_permission_body">Untuk memasang pembaruan ini dari GamingVault, izinkan sumber tidak dikenal di Setelan Android.</string>
+    <string name="update_action_open_settings">Buka Setelan</string>
+    <string name="update_ready_title">v%1$s siap dipasang</string>
+    <string name="update_ready_body">Unduhan selesai dan terverifikasi. Ketuk di bawah untuk memasang tanpa menghapus markah Anda.</string>
+    <string name="update_action_install">Pasang sekarang</string>
+    <string name="update_fallback_title">Unduh v%1$s di browser</string>
+    <string name="update_fallback_body">Tautan ini membuka halaman unduhan, bukan file APK langsung. Lanjutkan di browser Anda.</string>
+    <string name="update_action_open_browser">Buka di browser</string>
+    <string name="update_error_title">Pembaruan gagal</string>
+    <string name="update_action_retry">Coba lagi</string>
+</resources>

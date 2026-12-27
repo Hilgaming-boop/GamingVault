@@ -1,0 +1,144 @@
+<resources>
+    <string name="app_name">GamingVault</string>
+    <string name="brand_tagline">من HILGAMING</string>
+    <string name="source_domain">hilgaming.online</string>
+
+    <string name="nav_vault">الرئيسية</string>
+    <string name="nav_explore">استكشاف</string>
+    <string name="nav_saved">المحفوظات</string>
+    <string name="nav_alerts">التنبيهات</string>
+
+    <string name="channel_updates_name">تحديثات الألعاب</string>
+    <string name="channel_updates_desc">تنبيهات عند نشر مقالات وأدلة جديدة من hilgaming.online.</string>
+    <string name="channel_patches_name">الباتشات والمودات</string>
+    <string name="channel_patches_desc">أبرز تحديثات EA FC وPES وDLS وPPSSPP.</string>
+
+    <string name="action_sync_now">مزامنة</string>
+    <string name="action_check_updates">فحص الآن</string>
+    <string name="action_send_test_alert">تجربة التنبيه</string>
+    <string name="action_enable_notifications">تفعيل</string>
+    <string name="action_allow">السماح</string>
+    <string name="action_mark_all_read">تحديد الكل كمقروء</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_bookmark">حفظ</string>
+    <string name="action_remove_bookmark">إزالة الحفظ</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_text_size">حجم الخط</string>
+    <string name="action_clear_search">مسح البحث</string>
+    <string name="action_clear">مسح</string>
+    <string name="action_clear_history">مسح السجل</string>
+    <string name="action_refresh">تحديث</string>
+    <string name="action_open_browser">فتح في المتصفح</string>
+    <string name="action_close">إغلاق</string>
+
+    <string name="cd_app_logo">شعار GamingVault</string>
+    <string name="cd_article_cover">صورة غلاف المقال</string>
+    <string name="cd_notifications">الإشعارات والتحديثات</string>
+    <string name="cd_hub_info">الإعدادات</string>
+    <string name="cd_sync_indicator">مزامنة المقالات</string>
+    <string name="cd_offline_ready">متاح بدون إنترنت</string>
+
+    <string name="label_all">الكل</string>
+    <string name="home_alerts_prompt">احصل على تنبيهات المقالات الجديدة</string>
+    <string name="home_retry_status">غير متصل · إعادة المحاولة تلقائيًا</string>
+    <string name="home_empty_title">لا توجد مقالات هنا بعد</string>
+    <string name="home_empty_subtitle">جرّب تصنيفًا آخر أو اسحب للتحديث.</string>
+    <string name="min_read_format">%1$d د قراءة</string>
+
+    <string name="explore_title">استكشاف</string>
+    <string name="explore_search_hint">ابحث عن مقالات</string>
+    <string name="explore_empty_title">لا توجد نتائج</string>
+    <string name="explore_empty_subtitle">جرّب كلمة بحث أخرى.</string>
+    <string name="posts_count_single">مقال %1$d</string>
+    <string name="posts_count_plural">%1$d مقالات</string>
+
+    <string name="saved_title">المحفوظات</string>
+    <string name="saved_tab_bookmarks">المفضلة (%1$d)</string>
+    <string name="saved_tab_recent">الأخيرة (%1$d)</string>
+    <string name="saved_empty_bookmarks_title">لا توجد محفوظات بعد</string>
+    <string name="saved_empty_bookmarks_sub">احفظ مقالًا لقراءته هنا في أي وقت.</string>
+    <string name="saved_empty_recent_title">لا توجد مقالات حديثة</string>
+    <string name="saved_empty_recent_sub">المقالات التي تفتحها ستظهر هنا.</string>
+    <string name="saved_browse_cta">تصفّح المقالات</string>
+
+    <string name="alerts_title">التنبيهات</string>
+    <string name="alerts_disabled_notice">الإشعارات معطّلة</string>
+    <string name="alerts_update_alerts">تنبيهات التحديث</string>
+    <string name="alerts_background_checks">الفحص التلقائي</string>
+    <string name="alerts_topics">المواضيع</string>
+    <string name="alerts_retry_waiting">غير متصل · إعادة المحاولة عند الاتصال</string>
+    <string name="alerts_dark_mode">الوضع الداكن</string>
+    <string name="alerts_text_size">الحجم</string>
+    <string name="alerts_language">لغة التطبيق</string>
+    <string name="alerts_recent">الأخيرة</string>
+    <string name="alerts_empty_title">لا توجد تنبيهات بعد</string>
+    <string name="alerts_empty_sub">ستظهر التحديثات الجديدة هنا.</string>
+
+    <string name="freq_hourly">كل ساعة</string>
+    <string name="freq_six_hours">كل 6 ساعات</string>
+    <string name="freq_daily">يوميًا</string>
+
+    <string name="language_picker_title">اختر لغة التطبيق</string>
+    <string name="language_system_default">لغة النظام</string>
+    <string name="language_changed_msg">تم تحديث اللغة: %1$s</string>
+
+    <string name="about_title">الإعدادات</string>
+    <string name="about_source">المصدر</string>
+    <string name="about_cached_posts">المقالات المحفوظة</string>
+    <string name="about_bookmarks">المفضلة</string>
+    <string name="about_last_sync">آخر مزامنة</string>
+    <string name="about_retry_queue">إعادة المحاولة</string>
+    <string name="about_waiting_connection">بانتظار الاتصال</string>
+    <string name="about_rewarded_ads">إعلانات المكافأة</string>
+    <string name="about_ads_active">مفعّلة (24 س/مقال)</string>
+    <string name="about_ads_standby">جاهزة</string>
+    <string name="about_app_links">روابط التطبيق</string>
+    <string name="about_sync_now">مزامنة الآن</string>
+
+    <string name="reader_loading">جارٍ تحميل المقال…</string>
+    <string name="reader_not_found_title">المقال غير محفوظ بعد</string>
+    <string name="reader_not_found_sub">قم بالمزامنة لجلب هذا المقال المشارَك داخل GamingVault.</string>
+    <string name="reader_back_to_vault">العودة للرئيسية</string>
+    <string name="reader_up_next">التالي</string>
+    <string name="reader_watch_ad_unlock">شاهد إعلانًا لفتح التحميلات لمدة 24 ساعة</string>
+    <string name="reader_video_label">فيديو</string>
+    <string name="reader_open_youtube">فتح في YouTube</string>
+    <string name="reader_play_video">تشغيل الفيديو</string>
+    <string name="viewer_default_title">عارض التحميل</string>
+    <string name="viewer_unsupported_url">يستخدم هذا الرابط صيغة غير مدعومة.</string>
+
+    <string name="share_open_in_app">افتح في GamingVault: %1$s</string>
+    <string name="share_download_first">ليس لديك GamingVault؟ نزّله وثبّته أولًا: %1$s</string>
+
+    <string name="action_translate">ترجمة</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="translate_dialog_title">ترجمة المقال</string>
+    <string name="translate_translating">جارٍ الترجمة إلى %1$s…</string>
+    <string name="translate_banner_label">مترجم إلى %1$s</string>
+    <string name="translate_show_original">عرض الأصل</string>
+    <string name="translate_error_prefix">فشلت الترجمة: %1$s</string>
+    <string name="ad_label">إعلان</string>
+
+    <string name="about_app_version">إصدار التطبيق</string>
+    <string name="about_check_app_update">التحقق من تحديث التطبيق</string>
+    <string name="update_checking_now">جارٍ التحقق من التحديثات…</string>
+    <string name="update_dialog_title">تحديث جديد متاح</string>
+    <string name="update_version_transition">v%1$s → v%2$s</string>
+    <string name="update_whats_new">الجديد</string>
+    <string name="update_action_now">تحديث</string>
+    <string name="update_action_skip">تخطي الإصدار</string>
+    <string name="update_action_later">ليس الآن</string>
+    <string name="update_downloading_title">جارٍ تنزيل v%1$s…</string>
+    <string name="update_action_cancel">إلغاء</string>
+    <string name="update_permission_title">السماح بالتثبيت</string>
+    <string name="update_permission_body">لتثبيت هذا التحديث داخل GamingVault، اسمح بتثبيت التطبيقات غير المعروفة من إعدادات Android.</string>
+    <string name="update_action_open_settings">فتح الإعدادات</string>
+    <string name="update_ready_title">الإصدار v%1$s جاهز للتثبيت</string>
+    <string name="update_ready_body">اكتمل التنزيل وتم التحقق منه. اضغط أدناه للتثبيت دون فقدان محفوظاتك.</string>
+    <string name="update_action_install">تثبيت الآن</string>
+    <string name="update_fallback_title">تنزيل v%1$s في المتصفح</string>
+    <string name="update_fallback_body">هذا الرابط يفتح صفحة تنزيل وليس ملف APK مباشرًا. تابع عبر المتصفح لتنزيل أحدث إصدار.</string>
+    <string name="update_action_open_browser">فتح في المتصفح</string>
+    <string name="update_error_title">فشل التحديث</string>
+    <string name="update_action_retry">إعادة المحاولة</string>
+</resources>

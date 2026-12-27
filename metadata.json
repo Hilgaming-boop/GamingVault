@@ -1,0 +1,6 @@
+{
+  "name": "GamingVault",
+  "description": "Mobile football gaming news, patch showcases, setup guides, and update alerts adapted from hilgaming.online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

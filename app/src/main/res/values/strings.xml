@@ -1,0 +1,144 @@
+<resources>
+    <string name="app_name">GamingVault</string>
+    <string name="brand_tagline">BY HILGAMING</string>
+    <string name="source_domain">hilgaming.online</string>
+
+    <string name="nav_vault">Vault</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_alerts">Alerts</string>
+
+    <string name="channel_updates_name">Gaming Updates</string>
+    <string name="channel_updates_desc">Alerts when new articles, patch notes, and setup guides arrive from hilgaming.online.</string>
+    <string name="channel_patches_name">Patch &amp; Mod Showcases</string>
+    <string name="channel_patches_desc">New EA FC, PES, DLS, and PPSSPP community update spotlights.</string>
+
+    <string name="action_sync_now">Sync Site</string>
+    <string name="action_check_updates">Check now</string>
+    <string name="action_send_test_alert">Test alert</string>
+    <string name="action_enable_notifications">Enable</string>
+    <string name="action_allow">Allow</string>
+    <string name="action_mark_all_read">Mark all read</string>
+    <string name="action_share">Share</string>
+    <string name="action_bookmark">Bookmark</string>
+    <string name="action_remove_bookmark">Remove bookmark</string>
+    <string name="action_back">Back</string>
+    <string name="action_text_size">Text size</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_clear_history">Clear history</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_open_browser">Open in browser</string>
+    <string name="action_close">Close</string>
+
+    <string name="cd_app_logo">GamingVault logo</string>
+    <string name="cd_article_cover">Article cover image</string>
+    <string name="cd_notifications">Notifications and updates</string>
+    <string name="cd_hub_info">Settings</string>
+    <string name="cd_sync_indicator">Sync website articles</string>
+    <string name="cd_offline_ready">Available offline</string>
+
+    <string name="label_all">All</string>
+    <string name="home_alerts_prompt">Get alerts for new posts</string>
+    <string name="home_retry_status">Offline · retrying automatically</string>
+    <string name="home_empty_title">No posts here yet</string>
+    <string name="home_empty_subtitle">Try another label or pull down to refresh.</string>
+    <string name="min_read_format">%1$d min read</string>
+
+    <string name="explore_title">Explore</string>
+    <string name="explore_search_hint">Search articles</string>
+    <string name="explore_empty_title">No results</string>
+    <string name="explore_empty_subtitle">Try another keyword.</string>
+    <string name="posts_count_single">%1$d post</string>
+    <string name="posts_count_plural">%1$d posts</string>
+
+    <string name="saved_title">Saved</string>
+    <string name="saved_tab_bookmarks">Bookmarks (%1$d)</string>
+    <string name="saved_tab_recent">Recent (%1$d)</string>
+    <string name="saved_empty_bookmarks_title">No bookmarks yet</string>
+    <string name="saved_empty_bookmarks_sub">Bookmark an article to read it here anytime.</string>
+    <string name="saved_empty_recent_title">No recent articles</string>
+    <string name="saved_empty_recent_sub">Articles you open will show up here.</string>
+    <string name="saved_browse_cta">Browse articles</string>
+
+    <string name="alerts_title">Alerts</string>
+    <string name="alerts_disabled_notice">Notifications are disabled</string>
+    <string name="alerts_update_alerts">Update alerts</string>
+    <string name="alerts_background_checks">Background checks</string>
+    <string name="alerts_topics">Topics</string>
+    <string name="alerts_retry_waiting">Offline · retrying automatically when connected</string>
+    <string name="alerts_dark_mode">Dark mode</string>
+    <string name="alerts_text_size">Text size</string>
+    <string name="alerts_language">App language</string>
+    <string name="alerts_recent">Recent</string>
+    <string name="alerts_empty_title">No alerts yet</string>
+    <string name="alerts_empty_sub">New updates will appear here.</string>
+
+    <string name="freq_hourly">Every 1 hr</string>
+    <string name="freq_six_hours">Every 6 hrs</string>
+    <string name="freq_daily">Daily</string>
+
+    <string name="language_picker_title">Choose app language</string>
+    <string name="language_system_default">System default</string>
+    <string name="language_changed_msg">Language updated: %1$s</string>
+
+    <string name="about_title">Settings</string>
+    <string name="about_source">Source</string>
+    <string name="about_cached_posts">Cached posts</string>
+    <string name="about_bookmarks">Bookmarks</string>
+    <string name="about_last_sync">Last sync</string>
+    <string name="about_retry_queue">Retry queue</string>
+    <string name="about_waiting_connection">Waiting for connection</string>
+    <string name="about_rewarded_ads">Rewarded ads</string>
+    <string name="about_ads_active">Active (24h/article)</string>
+    <string name="about_ads_standby">Standby</string>
+    <string name="about_app_links">App share links</string>
+    <string name="about_sync_now">Sync now</string>
+
+    <string name="reader_loading">Loading article…</string>
+    <string name="reader_not_found_title">Article not cached yet</string>
+    <string name="reader_not_found_sub">Sync the feed to fetch this shared article inside GamingVault.</string>
+    <string name="reader_back_to_vault">Back to Vault</string>
+    <string name="reader_up_next">Up next</string>
+    <string name="reader_watch_ad_unlock">Watch ad to unlock downloads for 24h</string>
+    <string name="reader_video_label">Video</string>
+    <string name="reader_open_youtube">Open in YouTube</string>
+    <string name="reader_play_video">Play video</string>
+    <string name="viewer_default_title">Download Viewer</string>
+    <string name="viewer_unsupported_url">This link uses an unsupported address format.</string>
+
+    <string name="share_open_in_app">Open in GamingVault: %1$s</string>
+    <string name="share_download_first">Don\'t have GamingVault? Download &amp; install it first: %1$s</string>
+
+    <string name="action_translate">Translate</string>
+    <string name="action_retry">Retry</string>
+    <string name="translate_dialog_title">Translate article</string>
+    <string name="translate_translating">Translating to %1$s…</string>
+    <string name="translate_banner_label">Translated to %1$s</string>
+    <string name="translate_show_original">Show original</string>
+    <string name="translate_error_prefix">Translation failed: %1$s</string>
+    <string name="ad_label">Ad</string>
+
+    <string name="about_app_version">App version</string>
+    <string name="about_check_app_update">Check for app update</string>
+    <string name="update_checking_now">Checking for updates…</string>
+    <string name="update_dialog_title">New update available</string>
+    <string name="update_version_transition">v%1$s → v%2$s</string>
+    <string name="update_whats_new">What\'s new</string>
+    <string name="update_action_now">Update</string>
+    <string name="update_action_skip">Skip version</string>
+    <string name="update_action_later">Not now</string>
+    <string name="update_downloading_title">Downloading v%1$s…</string>
+    <string name="update_action_cancel">Cancel</string>
+    <string name="update_permission_title">Allow app installs</string>
+    <string name="update_permission_body">To install this update inside GamingVault, allow installing unknown apps for GamingVault in Android Settings.</string>
+    <string name="update_action_open_settings">Open Settings</string>
+    <string name="update_ready_title">v%1$s ready to install</string>
+    <string name="update_ready_body">The update finished downloading and passed verification. Tap below to install it without losing your bookmarks.</string>
+    <string name="update_action_install">Install now</string>
+    <string name="update_fallback_title">Download v%1$s in browser</string>
+    <string name="update_fallback_body">This update link opens a download page instead of a direct APK file. Continue in your browser to download the latest version.</string>
+    <string name="update_action_open_browser">Open in browser</string>
+    <string name="update_error_title">Update failed</string>
+    <string name="update_action_retry">Try again</string>
+</resources>

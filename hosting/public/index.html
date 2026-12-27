@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0c0e12" />
+  <title>GamingVault — Mobile Gaming Reader</title>
+  <meta name="description" content="Open shared articles directly in GamingVault, the fast mobile reader for hilgaming.online." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="card">
+    <div class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 12h4m-2-2v4m7-2h.01M17 10h.01" />
+        <rect x="2" y="6" width="20" height="12" rx="5" />
+      </svg>
+    </div>
+
+    <p class="eyebrow">By HilGaming</p>
+    <h1>GamingVault</h1>
+    <p class="subtitle">
+      Read updates, patch notes, and setup guides from hilgaming.online in a fast native Android app with offline reading and instant translation.
+    </p>
+
+    <div class="actions">
+      <a id="installBtn" class="btn btn-primary" href="#" rel="noopener noreferrer">
+        Download &amp; Install GamingVault
+      </a>
+    </div>
+
+    <p class="meta">
+      Android App Links verified host for GamingVault shared articles.
+    </p>
+  </main>
+
+  <p class="footer">GamingVault · hilgaming</p>
+
+  <script>
+    (function () {
+      // Update this URL whenever you host your APK or publish on Google Play.
+      var DOWNLOAD_URL = "https://modsfire.com/Vv2ZNI3fLvpwW8J";
+      var installBtn = document.getElementById("installBtn");
+      if (installBtn && /^https:\/\//i.test(DOWNLOAD_URL)) {
+        installBtn.href = DOWNLOAD_URL;
+      }
+    })();
+  </script>
+</body>
+</html>

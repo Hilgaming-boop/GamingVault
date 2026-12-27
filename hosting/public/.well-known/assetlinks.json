@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hilgaming.vault",
+      "sha256_cert_fingerprints": [
+        "02:A7:DB:D5:0F:BE:DA:1D:85:04:97:93:33:3C:0E:1B:17:9C:5B:C1:DE:42:AD:DD:A1:B6:6F:EC:A3:98:00:42"
+      ]
+    }
+  }
+]
